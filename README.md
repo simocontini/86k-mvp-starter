@@ -11,9 +11,8 @@ Template to start every new product (MVP) with the 86k framework.
    ti chiede cosa costruire, se hai un design system (altrimenti usa 86k Admin UI) e i dati del brand,
    poi lancia `86k bootstrap`, verifica i controlli e apre la prima PR.
 
-Il framework è una repository privata: l'ambiente dell'agente deve poterla leggere via SSH
-(chiave personale o deploy key). Vedi la sezione sull'accesso privato nella
-[guida](https://github.com/simocontini/86k-ai-framework/blob/main/docs/getting-started.it.md).
+Il framework è pubblico e si installa via HTTPS dal tag di rilascio: non servono chiavi SSH,
+deploy key o secret. Vedi la [guida](https://github.com/simocontini/86k-ai-framework/blob/main/docs/getting-started.it.md).
 
 ## How to use it
 
@@ -21,8 +20,10 @@ Il framework è una repository privata: l'ambiente dell'agente deve poterla legg
 2. Open the new repository in your coding agent.
 3. The agent reads `AGENTS.md`, finds no `.framework/project.json` and runs the `bootstrap-mvp` skill.
 
+The framework is public and installs over HTTPS from its release tag, with no SSH key, deploy key or secret.
+
 ## Manutenzione del template
 
-Questa repository si rigenera con `86k init` dal framework. Per aggiornarla: cambia la versione
-del framework in `package.json`, esegui `pnpm install` e `pnpm exec 86k sync`, poi apri una PR.
+Questa repository si rigenera con `86k init` dal framework. Per aggiornarla: cambia il tag
+del framework in `package.json` (`#vX.Y.Z`) e nella voce di `.framework/approved-dependencies.json`, esegui `pnpm install` e `pnpm exec 86k sync`, poi apri una PR.
 Non sviluppare prodotti qui.

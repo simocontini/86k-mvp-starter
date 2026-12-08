@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "86k": {
+      "source": {
+        "source": "github",
+        "repo": "simocontini/86k-ai-framework"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "86k-guard@86k": true
+  }
+}

@@ -1,0 +1,36 @@
+# DOC — Documentation
+
+Documentation is part of the feature, not a follow-up.
+
+| ID | Rule | Enforcement |
+|---|---|---|
+| DOC-1 | A pull request that changes source code MUST change documentation (`docs/`, a `README`, `CHANGELOG.md`) or declare `Docs-Impact: none - <reason>` in a commit message. | `86k-check docs` |
+| DOC-2 | `CHANGELOG.md` gets an entry for every user-visible change, under `Unreleased`, grouped as Added / Changed / Fixed / Removed / Security. | review |
+| DOC-3 | Each feature has a page in `docs/features/<feature>.md` describing behaviour, roles, rules, edge cases and the API operations it uses. | review |
+| DOC-4 | Architectural decisions are recorded as ADRs in `docs/adr/NNNN-title.md` (template in `templates/adr/`). ADRs are never edited after acceptance: a new ADR supersedes the old one. | review |
+| DOC-5 | The root `AGENTS.md` stays short (≤ 200 lines): principles, commands, pointers. Details go to `docs/` and skills. | review |
+| DOC-6 | Lessons learned (a bug cause, a tool pitfall, a non-obvious constraint) become a rule, a test or a doc entry in `docs/lessons/` within the same PR, not a private note. | review (workflow state 9) |
+| DOC-7 | Docs state facts with dates and versions; claims of "done/verified" link to the test or CI run that proves them. | review |
+| DOC-9 | Framework files installed by `86k init` (`.framework/standards|methodology|templates|tooling`, `.agents/skills`, `.claude/skills`, generated adapters) are managed: never edit them in the project; change the framework and run `86k sync`. | `86k-check adapters` + 86k-guard hook |
+| DOC-8 | Language: rules, ADRs and code comments in English; user guides MAY be bilingual (`*.en.md`, `*.it.md`). Both versions change in the same PR. | review |
+| DOC-11 | `AGENTS.md` is the canonical agent entry point. Framework instruction adapters only refer to that file. | `86k-check adapters` |
+| DOC-12 | A product started from the 86k starter records its product summary and design choices (design system, brand accent, logo, assistant, interface language) in `.framework/project.json`, created by `86k bootstrap`. Agents read it before product or UI work and change it only through a reviewed PR. | `86k-check project` |
+| DOC-10 | Rule IDs cited in code or documentation MUST be declared in the core standards. | `86k-check rule-ids` |
+
+## Minimum documentation set of a project
+
+```
+AGENTS.md                 constitution for humans and agents (from templates/AGENTS.md)
+CLAUDE.md                 "@AGENTS.md" (Claude Code entry point)
+README.md                 what it is, how to run it, how to test it
+CHANGELOG.md
+docs/
+  architecture.md         layers, modules, data flow (one diagram)
+  glossary.md             domain terms and allowed non-English words
+  features/<feature>.md   one page per feature
+  adr/NNNN-*.md           decisions
+  lessons/                lessons learned, linked from AGENTS.md when relevant
+  runbooks/               operational procedures (deploy, rollback, incident)
+```
+
+The `update-docs` skill applies these rules at the end of every task.

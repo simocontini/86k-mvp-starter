@@ -1,6 +1,6 @@
 {
   "extraKnownMarketplaces": {
-    "86k": {
+    "keel": {
       "source": {
         "source": "github",
         "repo": "simocontini/Keel"
@@ -8,6 +8,6 @@
     }
   },
   "enabledPlugins": {
-    "86k-guard@86k": true
+    "keel-guard@keel": true
   }
 }

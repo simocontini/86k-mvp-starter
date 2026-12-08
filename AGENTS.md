@@ -4,11 +4,11 @@
 
 - Check the host for the [recommended skills](.framework/methodology/recommended-skills.en.md). Tell the user which tools are missing, provide the documented commands, and ask for approval. Install external skills only after explicit user approval. Follow 86k standards when instructions conflict. (DOC-5, SEC-A2)
 - If the project layout is missing, run `86k init` from its root and inspect `86k status`. Read the selected profile before adding product files. (ARC-7, DOC-9)
-- If `.framework/project.json` is missing, run the `bootstrap-mvp` skill before any other work. Read that file before product or UI work. (DOC-12)
+- If `.framework/project.json` is missing, run the `bootstrap-mvp` skill before any other work. Read that file before product or UI work, and `docs/design-system/README.md` when it exists. (DOC-12, UI-1)
 
 ## Required feature workflow
 
-1. Write a short spec with testable acceptance criteria in `docs/features/<feature>.md`. (DOC-3, TST-2)
+1. Write a short spec with testable acceptance criteria in `docs/features/<feature>.md`, starting from `docs/features/_template.md`, and commit it before or with the first code change. (DOC-3, TST-2)
 2. Define or update the OpenAPI contract in `packages/api-spec` before writing code. For a feature with no API impact, record the reason in the spec. (API-1, API-6, API-10, ARC-8)
 3. Run `86k codegen` to generate types, request and response validators, and the client from the contract. Verify freshness if the contract is unchanged. (API-2, GIT-8)
 4. Write tests and see them fail for the new behaviour. Cover domain, services, HTTP and UI for the layers the feature touches. (TST-1, TST-2, TST-4, TST-5, TST-13)

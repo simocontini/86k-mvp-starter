@@ -3,7 +3,7 @@
     {
       "name": "@86k/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/Keel.git#01ac5d5c69065ca8500be0943f3ff30869b12d5e",
+      "spec": "git+https://github.com/simocontini/Keel.git#f39776ba044d4fa2ca3f031335e1c891c146268a",
       "reason": "86k framework release v0.4.0, installed over HTTPS from the public repository; the lockfile pins commit d3cbfd6",
       "approvedBy": "simocontini",
       "date": "2026-12-08"

@@ -7,6 +7,7 @@ All notable changes to this project. Format: Keep a Changelog; versioning: SemVe
 ### Added
 - CI stays green in this template repository before the bootstrap: the job sets `FRAMEWORK_TEMPLATE_REPOSITORY` from `github.event.repository.is_template`, so the `project` gate accepts the missing `.framework/project.json` here and still requires it in products. A placeholder `test` script runs until `86k bootstrap` replaces it.
 ### Changed
+- Framework updated: `replit.md` now says the repository is already the project, and agents starting from an empty folder can run `npx --yes --package github:simocontini/Keel 86k new`. The README has ready prompts for both starts.
 - Framework updated so the `bootstrap-mvp` skill always asks whether the user has a design system to load before the brand questions.
 - Framework and template repositories renamed to `simocontini/Keel` and `simocontini/Keel-starter`: the dependency, approval, README links and the Claude Code marketplace source use the new names.
 - First open for agents: the README has a section for AI agents (work in the project root, follow the `bootstrap-mvp` skill, ask every question, never copy components from the framework by hand), and `AGENTS.md` puts the bootstrap first with the skill's path.

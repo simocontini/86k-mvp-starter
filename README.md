@@ -1,4 +1,4 @@
-# 86k MVP starter
+# Keel starter
 
 Template per avviare ogni nuovo prodotto (MVP) con il [framework Keel](https://github.com/simocontini/Keel).
 Template to start every new product (MVP) with the 86k framework.
@@ -8,8 +8,10 @@ Template to start every new product (MVP) with the 86k framework.
 Se ti hanno chiesto di usare questo template / If you were asked to use this template:
 
 1. Lavora nella radice del progetto dell'utente. Se il progetto non è stato creato con **Use this template**,
-   copia nella radice tutti i file di questa repository tranne la cartella `.git`. Non clonarla in una sottocartella
-   e non usarla solo come riferimento. / Work in the user's project root; copy every file except `.git` there.
+   esegui nella radice `npx --yes --package github:simocontini/Keel 86k new`: copia lo starter e installa le dipendenze.
+   Non clonare questa repository in una sottocartella e non usarla solo come riferimento.
+   / Work in the user's project root. If it was not created from the template, run
+   `npx --yes --package github:simocontini/Keel 86k new` there.
 2. Esegui `pnpm install`, poi leggi `AGENTS.md` e segui `.agents/skills/bootstrap-mvp/SKILL.md` passo per passo.
    / Run `pnpm install`, then follow `AGENTS.md` and the `bootstrap-mvp` skill step by step.
 3. Fai all'utente tutte le domande della skill, senza proporre nome, descrizione o prima funzione.
@@ -35,6 +37,21 @@ deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/ma
 3. The agent reads `AGENTS.md`, finds no `.framework/project.json` and runs the `bootstrap-mvp` skill.
 
 The framework is public and installs over HTTPS from its release tag, with no SSH key, deploy key or secret.
+
+## Prompt pronti / Ready prompts
+
+Da una cartella vuota (nuova app Replit, nuova cartella per Claude Code):
+
+```text
+Esegui `npx --yes --package github:simocontini/Keel 86k new` nella radice del progetto, poi fai quello che stampa.
+Voglio una dashboard admin per <chi la usa>.
+```
+
+Da un repository creato con **Use this template** e aperto nell'agente (Replit: Import from GitHub):
+
+```text
+Leggi AGENTS.md e segui la skill bootstrap-mvp. Voglio una dashboard admin per <chi la usa>.
+```
 
 ## Manutenzione del template
 

@@ -7,11 +7,13 @@ Template to start every new product (MVP) with the 86k framework.
 
 Se ti hanno chiesto di usare questo template / If you were asked to use this template:
 
-1. Lavora nella radice del progetto dell'utente. Se il progetto non è stato creato con **Use this template**,
-   esegui nella radice `npx --yes --package github:simocontini/Keel 86k new`: copia lo starter e installa le dipendenze.
-   Non clonare questa repository in una sottocartella e non usarla solo come riferimento.
-   / Work in the user's project root. If it was not created from the template, run
-   `npx --yes --package github:simocontini/Keel 86k new` there.
+1. Lavora nella radice del progetto dell'utente. Se la radice è vuota, esegui
+   `npx --yes --package github:simocontini/Keel 86k new`: copia lo starter e installa le dipendenze.
+   Se contiene già altri file, fermati e chiedi all'utente di creare un repository con **Use this template**
+   (o di partire da una cartella vuota). Non clonare questa repository in una sottocartella e non usarla
+   solo come riferimento. / Work in the user's project root. If it is empty, run
+   `npx --yes --package github:simocontini/Keel 86k new` there. If it already holds other files, stop and ask the
+   user to create a repository from the template or start from an empty folder.
 2. Esegui `pnpm install`, poi leggi `AGENTS.md` e segui `.agents/skills/bootstrap-mvp/SKILL.md` passo per passo.
    / Run `pnpm install`, then follow `AGENTS.md` and the `bootstrap-mvp` skill step by step.
 3. Fai all'utente tutte le domande della skill, senza proporre nome, descrizione o prima funzione.

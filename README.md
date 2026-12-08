@@ -1,6 +1,6 @@
 # 86k MVP starter
 
-Template per avviare ogni nuovo prodotto (MVP) con il [framework 86k](https://github.com/simocontini/86k-ai-framework).
+Template per avviare ogni nuovo prodotto (MVP) con il [framework Keel](https://github.com/simocontini/Keel).
 Template to start every new product (MVP) with the 86k framework.
 
 ## Come si usa
@@ -12,7 +12,7 @@ Template to start every new product (MVP) with the 86k framework.
    poi lancia `86k bootstrap`, verifica i controlli e apre la prima PR.
 
 Il framework è pubblico e si installa via HTTPS dal tag di rilascio: non servono chiavi SSH,
-deploy key o secret. Vedi la [guida](https://github.com/simocontini/86k-ai-framework/blob/main/docs/getting-started.it.md).
+deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/main/docs/getting-started.it.md).
 
 ## How to use it
 

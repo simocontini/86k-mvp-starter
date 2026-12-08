@@ -7,6 +7,7 @@ All notable changes to this project. Format: Keep a Changelog; versioning: SemVe
 ### Added
 - CI stays green in this template repository before the bootstrap: the job sets `FRAMEWORK_TEMPLATE_REPOSITORY` from `github.event.repository.is_template`, so the `project` gate accepts the missing `.framework/project.json` here and still requires it in products. A placeholder `test` script runs until `86k bootstrap` replaces it.
 ### Changed
+- Framework and template repositories renamed to `simocontini/Keel` and `simocontini/Keel-starter`: the dependency, approval, README links and the Claude Code marketplace source use the new names.
 - Framework pinned to the `v0.4.0` release commit (d3cbfd6): the bootstrap installs the shadcn web app and the 86k Admin UI components, and `86k-check specs` requires a spec with acceptance criteria before feature code. `docs/features/_template.md` is the spec template.
 - The framework installs over HTTPS from the public repository on the `v0.4.0` tag; the lockfile pins commit d3cbfd6. The dependency is recorded in `.framework/approved-dependencies.json`.
 ### Fixed

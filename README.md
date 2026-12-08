@@ -1,7 +1,20 @@
 # 86k MVP starter
 
-Template per avviare ogni nuovo prodotto (MVP) con il [framework 86k](https://github.com/simocontini/86k-ai-framework).
+Template per avviare ogni nuovo prodotto (MVP) con il [framework Keel](https://github.com/simocontini/Keel).
 Template to start every new product (MVP) with the 86k framework.
+
+## Per gli agenti AI / For AI agents
+
+Se ti hanno chiesto di usare questo template / If you were asked to use this template:
+
+1. Lavora nella radice del progetto dell'utente. Se il progetto non è stato creato con **Use this template**,
+   copia nella radice tutti i file di questa repository tranne la cartella `.git`. Non clonarla in una sottocartella
+   e non usarla solo come riferimento. / Work in the user's project root; copy every file except `.git` there.
+2. Esegui `pnpm install`, poi leggi `AGENTS.md` e segui `.agents/skills/bootstrap-mvp/SKILL.md` passo per passo.
+   / Run `pnpm install`, then follow `AGENTS.md` and the `bootstrap-mvp` skill step by step.
+3. Fai all'utente tutte le domande della skill, senza proporre nome, descrizione o prima funzione.
+   Non copiare componenti dal repository del framework: li installa `86k bootstrap`.
+   / Ask every question in the skill. Never copy components from the framework repository: `86k bootstrap` installs them.
 
 ## Come si usa
 
@@ -12,7 +25,7 @@ Template to start every new product (MVP) with the 86k framework.
    poi lancia `86k bootstrap`, verifica i controlli e apre la prima PR.
 
 Il framework è pubblico e si installa via HTTPS dal tag di rilascio: non servono chiavi SSH,
-deploy key o secret. Vedi la [guida](https://github.com/simocontini/86k-ai-framework/blob/main/docs/getting-started.it.md).
+deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/main/docs/getting-started.it.md).
 
 ## How to use it
 

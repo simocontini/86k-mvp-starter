@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@86k/ai-framework':
-        specifier: git+https://github.com/simocontini/86k-ai-framework.git#9d73aee2540b121017355906a5b49f189aafb2e4
-        version: https://codeload.github.com/simocontini/86k-ai-framework/tar.gz/9d73aee2540b121017355906a5b49f189aafb2e4(eslint@9.39.5)(typescript@5.9.3)
+        specifier: git+https://github.com/simocontini/Keel.git#409fd2c83ac0bd2a2abccb5efef4886e72934e3c
+        version: https://codeload.github.com/simocontini/Keel/tar.gz/409fd2c83ac0bd2a2abccb5efef4886e72934e3c(eslint@9.39.5)(typescript@5.9.3)
       eslint:
         specifier: ^9.39.5
         version: 9.39.5
@@ -20,8 +20,8 @@ importers:
 
 packages:
 
-  '@86k/ai-framework@https://codeload.github.com/simocontini/86k-ai-framework/tar.gz/9d73aee2540b121017355906a5b49f189aafb2e4':
-    resolution: {tarball: https://codeload.github.com/simocontini/86k-ai-framework/tar.gz/9d73aee2540b121017355906a5b49f189aafb2e4}
+  '@86k/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/409fd2c83ac0bd2a2abccb5efef4886e72934e3c':
+    resolution: {tarball: https://codeload.github.com/simocontini/Keel/tar.gz/409fd2c83ac0bd2a2abccb5efef4886e72934e3c}
     version: 0.4.0
     engines: {node: '>=22.18'}
     hasBin: true
@@ -653,7 +653,7 @@ packages:
 
 snapshots:
 
-  '@86k/ai-framework@https://codeload.github.com/simocontini/86k-ai-framework/tar.gz/9d73aee2540b121017355906a5b49f189aafb2e4(eslint@9.39.5)(typescript@5.9.3)':
+  '@86k/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/409fd2c83ac0bd2a2abccb5efef4886e72934e3c(eslint@9.39.5)(typescript@5.9.3)':
     dependencies:
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)

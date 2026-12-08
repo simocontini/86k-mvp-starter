@@ -30,8 +30,35 @@ jobs:
         with:
           node-version: 22
           cache: pnpm
+      - name: Prepare read-only framework access
+        id: framework_ssh
+        shell: bash
+        env:
+          FRAMEWORK_DEPLOY_KEY: ${{ secrets.FRAMEWORK_DEPLOY_KEY }}
+        run: |
+          set +x
+          : "${FRAMEWORK_DEPLOY_KEY:?Configure the FRAMEWORK_DEPLOY_KEY Actions secret}"
+          key=$(mktemp "$RUNNER_TEMP/86k-deploy-key.XXXXXX")
+          trap 'rm -f -- "$key"' ERR
+          chmod 600 "$key"
+          printf '%s\n' "$FRAMEWORK_DEPLOY_KEY" > "$key"
+          ssh_command="ssh -F /dev/null -i \"$key\" \
+            -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile=\"$PWD/.github/ssh/github-known-hosts\" -o GlobalKnownHostsFile=/dev/null"
+          printf 'command=%s\nkey=%s\n' "$ssh_command" "$key" >> "$GITHUB_OUTPUT"
       - name: Install
+        env:
+          GIT_SSH_COMMAND: ${{ steps.framework_ssh.outputs.command }}
         run: pnpm install --frozen-lockfile
+      - name: Remove temporary deploy key
+        if: ${{ always() }}
+        shell: bash
+        env:
+          FRAMEWORK_TEMP_KEY: ${{ steps.framework_ssh.outputs.key }}
+        run: |
+          if [[ "$FRAMEWORK_TEMP_KEY" == "$RUNNER_TEMP"/86k-deploy-key.* ]]; then
+            rm -f -- "$FRAMEWORK_TEMP_KEY"
+          fi
       - name: Audit production dependencies
         run: pnpm audit --prod --audit-level high
       - name: Typecheck

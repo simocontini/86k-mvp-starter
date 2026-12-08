@@ -1,10 +1,10 @@
 {
   "dependencies": [
     {
-      "name": "@86k/ai-framework",
+      "name": "@keel/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/Keel.git#cde26739138b2a612bcd1b8f8cdfb8225f0625d2",
-      "reason": "86k framework release v0.4.0, installed over HTTPS from the public repository; the lockfile pins commit d3cbfd6",
+      "spec": "git+https://github.com/simocontini/Keel.git#91a58a808846b1c2e3331213a5709e68d844da68",
+      "reason": "Keel AI framework, installed over HTTPS from the public repository at a pinned commit",
       "approvedBy": "simocontini",
       "date": "2026-12-08"
     }

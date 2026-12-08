@@ -1,5 +1,5 @@
 {
-  "name": "86k-mvp-starter",
+  "name": "keel-starter",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.26.1",
@@ -10,11 +10,11 @@
     "lint": "eslint .",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "node -e \"console.log('No tests before bootstrap: run the bootstrap-mvp skill.')\"",
-    "codegen": "86k codegen",
-    "check": "86k-check all"
+    "codegen": "keel codegen",
+    "check": "keel-check all"
   },
   "devDependencies": {
-    "@86k/ai-framework": "git+https://github.com/simocontini/Keel.git#cde26739138b2a612bcd1b8f8cdfb8225f0625d2",
+    "@keel/ai-framework": "git+https://github.com/simocontini/Keel.git#91a58a808846b1c2e3331213a5709e68d844da68",
     "eslint": "^9.39.5",
     "typescript": "~5.9.3"
   }

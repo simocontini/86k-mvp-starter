@@ -8,9 +8,9 @@ importers:
 
   .:
     devDependencies:
-      '@86k/ai-framework':
-        specifier: git+https://github.com/simocontini/Keel.git#cde26739138b2a612bcd1b8f8cdfb8225f0625d2
-        version: https://codeload.github.com/simocontini/Keel/tar.gz/cde26739138b2a612bcd1b8f8cdfb8225f0625d2(eslint@9.39.5)(typescript@5.9.3)
+      '@keel/ai-framework':
+        specifier: git+https://github.com/simocontini/Keel.git#91a58a808846b1c2e3331213a5709e68d844da68
+        version: https://codeload.github.com/simocontini/Keel/tar.gz/91a58a808846b1c2e3331213a5709e68d844da68(eslint@9.39.5)(typescript@5.9.3)
       eslint:
         specifier: ^9.39.5
         version: 9.39.5
@@ -19,15 +19,6 @@ importers:
         version: 5.9.3
 
 packages:
-
-  '@86k/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/cde26739138b2a612bcd1b8f8cdfb8225f0625d2':
-    resolution: {tarball: https://codeload.github.com/simocontini/Keel/tar.gz/cde26739138b2a612bcd1b8f8cdfb8225f0625d2}
-    version: 0.4.0
-    engines: {node: '>=22.18'}
-    hasBin: true
-    peerDependencies:
-      eslint: ^9.30.0
-      typescript: '>=5.4'
 
   '@babel/code-frame@7.29.17':
     resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
@@ -97,6 +88,15 @@ packages:
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+
+  '@keel/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/91a58a808846b1c2e3331213a5709e68d844da68':
+    resolution: {tarball: https://codeload.github.com/simocontini/Keel/tar.gz/91a58a808846b1c2e3331213a5709e68d844da68}
+    version: 0.4.0
+    engines: {node: '>=22.18'}
+    hasBin: true
+    peerDependencies:
+      eslint: ^9.30.0
+      typescript: '>=5.4'
 
   '@redocly/ajv@8.11.2':
     resolution: {integrity: sha512-io1JpnwtIcvojV7QKDUSIuMN/ikdOUd1ReEnUnMKGfDVridQZ31J0MmIuqwuRjWDZfmvr+Q0MqCcfHM2gTivOg==}
@@ -653,20 +653,6 @@ packages:
 
 snapshots:
 
-  '@86k/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/cde26739138b2a612bcd1b8f8cdfb8225f0625d2(eslint@9.39.5)(typescript@5.9.3)':
-    dependencies:
-      ajv: 8.20.0
-      ajv-formats: 3.0.1(ajv@8.20.0)
-      eslint: 9.39.5
-      eslint-plugin-sonarjs: 4.2.3(eslint@9.39.5)
-      openapi-typescript: 7.13.0(typescript@5.9.3)
-      typescript: 5.9.3
-      typescript-eslint: 8.75.0(eslint@9.39.5)(typescript@5.9.3)
-      yaml: 2.9.1
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-
   '@babel/code-frame@7.29.17':
     dependencies:
       '@babel/helper-validator-identifier': 7.29.17
@@ -738,6 +724,20 @@ snapshots:
   '@humanwhocodes/retry@0.4.3': {}
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
+
+  '@keel/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/91a58a808846b1c2e3331213a5709e68d844da68(eslint@9.39.5)(typescript@5.9.3)':
+    dependencies:
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      eslint: 9.39.5
+      eslint-plugin-sonarjs: 4.2.3(eslint@9.39.5)
+      openapi-typescript: 7.13.0(typescript@5.9.3)
+      typescript: 5.9.3
+      typescript-eslint: 8.75.0(eslint@9.39.5)(typescript@5.9.3)
+      yaml: 2.9.1
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
 
   '@redocly/ajv@8.11.2':
     dependencies:

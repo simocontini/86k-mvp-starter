@@ -13,8 +13,9 @@ Se ti hanno chiesto di usare questo template / If you were asked to use this tem
 2. Esegui `pnpm install`, poi leggi `AGENTS.md` e segui `.agents/skills/bootstrap-mvp/SKILL.md` passo per passo.
    / Run `pnpm install`, then follow `AGENTS.md` and the `bootstrap-mvp` skill step by step.
 3. Fai all'utente tutte le domande della skill, senza proporre nome, descrizione o prima funzione.
+   Chiedi sempre se ha un design system da caricare, prima delle domande su colore, logo e lingua.
    Non copiare componenti dal repository del framework: li installa `86k bootstrap`.
-   / Ask every question in the skill. Never copy components from the framework repository: `86k bootstrap` installs them.
+   / Ask every question in the skill, including whether the user has a design system to load. Never copy components from the framework repository: `86k bootstrap` installs them.
 
 ## Come si usa
 

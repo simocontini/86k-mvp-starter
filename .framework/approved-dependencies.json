@@ -3,7 +3,7 @@
     {
       "name": "@86k/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/86k-ai-framework.git#v0.4.0",
+      "spec": "git+https://github.com/simocontini/86k-ai-framework.git#9d73aee2540b121017355906a5b49f189aafb2e4",
       "reason": "86k framework release v0.4.0, installed over HTTPS from the public repository; the lockfile pins commit d3cbfd6",
       "approvedBy": "simocontini",
       "date": "2026-12-08"

@@ -13,7 +13,7 @@
     "check": "86k-check all"
   },
   "devDependencies": {
-    "@86k/ai-framework": "git+ssh://git@github.com/simocontini/86k-ai-framework.git#d3cbfd6bf0ad182085e376d62b157b5276b607ff",
+    "@86k/ai-framework": "git+https://github.com/simocontini/86k-ai-framework.git#v0.4.0",
     "eslint": "^9.39.5",
     "typescript": "~5.9.3"
   }

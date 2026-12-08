@@ -7,13 +7,19 @@ Template to start every new product (MVP) with the 86k framework.
 
 Se ti hanno chiesto di usare questo template / If you were asked to use this template:
 
-1. Lavora nella radice del progetto dell'utente. Se la radice è vuota, esegui
-   `npx --yes --package github:simocontini/Keel 86k new`: copia lo starter e installa le dipendenze.
-   Se contiene già altri file, fermati e chiedi all'utente di creare un repository con **Use this template**
-   (o di partire da una cartella vuota). Non clonare questa repository in una sottocartella e non usarla
-   solo come riferimento. / Work in the user's project root. If it is empty, run
-   `npx --yes --package github:simocontini/Keel 86k new` there. If it already holds other files, stop and ask the
-   user to create a repository from the template or start from an empty folder.
+1. Lavora nella radice del progetto dell'utente. Se la radice è già una repository creata da questo template
+   (contiene `AGENTS.md` e `package.json` con nome `86k-mvp-starter`), passa al punto 2. Se è vuota, esegui
+   `npx --yes --package github:simocontini/Keel 86k new`: copia lo starter e installa le dipendenze. Se non è
+   ancora una repository Git, esegui `git init -b main` e fai un primo commit con i file dello starter; prima di
+   aprire la PR chiedi all'utente di collegare una repository GitHub come `origin` (finché manca `origin/main`,
+   usa `--base main` nei controlli). Se contiene altri file, fermati e chiedi all'utente di creare un repository
+   con **Use this template** (o di partire da una cartella vuota). Non clonare questa repository in una
+   sottocartella e non usarla solo come riferimento. / Work in the user's project root. If it already is a
+   repository created from this template (`AGENTS.md` plus a `package.json` named `86k-mvp-starter`), go to step 2.
+   If it is empty, run `npx --yes --package github:simocontini/Keel 86k new` there; if it is not a Git repository
+   yet, run `git init -b main`, commit the starter files as the first commit, and ask the user to connect a GitHub
+   repository as `origin` before the PR (use `--base main` for the checks until `origin/main` exists). If it holds
+   other files, stop and ask the user to create a repository from the template or start from an empty folder.
 2. Esegui `pnpm install`, poi leggi `AGENTS.md` e segui `.agents/skills/bootstrap-mvp/SKILL.md` passo per passo.
    / Run `pnpm install`, then follow `AGENTS.md` and the `bootstrap-mvp` skill step by step.
 3. Fai all'utente tutte le domande della skill, senza proporre nome, descrizione o prima funzione.

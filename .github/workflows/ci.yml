@@ -20,6 +20,7 @@ jobs:
     timeout-minutes: 30
     env:
       FRAMEWORK_BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+      FRAMEWORK_TEMPLATE_REPOSITORY: ${{ github.event.repository.is_template }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:

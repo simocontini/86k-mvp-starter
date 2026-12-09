@@ -14,7 +14,7 @@
     "check": "keel-check all"
   },
   "devDependencies": {
-    "@keel/ai-framework": "git+https://github.com/simocontini/Keel.git#1dd55d006bb400956bbde37211b9db0a4d888703",
+    "@keel/ai-framework": "git+https://github.com/simocontini/Keel.git#b7a86ba24934cd33a842f404cf80ff5e38218c5c",
     "eslint": "^9.39.5",
     "typescript": "~5.9.3"
   }

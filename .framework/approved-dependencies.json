@@ -3,7 +3,7 @@
     {
       "name": "@keel/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/Keel.git#665ba4f74c0dee97735bf5eb8abf1501f6038d1d",
+      "spec": "git+https://github.com/simocontini/Keel.git#0a9cb9ec15a831730a3946754eaedfad437976fd",
       "reason": "Keel AI framework, installed over HTTPS from the public repository at a pinned commit",
       "approvedBy": "simocontini",
       "date": "2026-12-08"

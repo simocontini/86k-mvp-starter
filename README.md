@@ -3,6 +3,29 @@
 Template per avviare ogni nuovo prodotto (MVP) con il [framework Keel](https://github.com/simocontini/Keel).
 Template to start every new product (MVP) with the Keel framework.
 
+## Inizia qui / Start here
+
+**Con Claude Code** (consigliato se è la prima volta) / **With Claude Code** (recommended if this is your first time):
+
+1. Crea una cartella vuota e apri Claude Code al suo interno. / Create an empty folder and open Claude Code in it.
+2. Installa il plugin Keel / Install the Keel plugin:
+   ```
+   /plugin marketplace add simocontini/Keel
+   /plugin install keel@keel
+   ```
+3. Scrivi `/keel-new` seguito da cosa vuoi costruire. Claude crea il progetto da questo template, ti fa qualche domanda
+   e apre la prima pull request. / Type `/keel-new` followed by what you want to build: Claude creates the project from
+   this template, asks a few questions and opens the first pull request.
+
+Poi / Then: `/keel-feature` per una nuova funzione / for a new feature, `/keel-fix` per un errore / for a bug,
+`/keel-done` per controllare tutto e aprire la PR / to check everything and open the PR, `/keel-help` per sapere a che
+punto sei / to see where you are. Se hai già creato un repository da questo template, aprilo in Claude Code e scrivi
+`/keel-new`: il progetto ti propone il plugin quando accetti la fiducia nella cartella. / If you already created a
+repository from this template, open it in Claude Code and type `/keel-new`: the project offers the plugin when you
+trust the folder.
+
+Con altri agenti (Codex, Cursor, Replit Agent) segui le sezioni qui sotto. / With other agents, follow the sections below.
+
 ## Per gli agenti AI / For AI agents
 
 Se ti hanno chiesto di usare questo template / If you were asked to use this template:

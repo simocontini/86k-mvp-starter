@@ -8,6 +8,7 @@
     }
   },
   "enabledPlugins": {
-    "keel-guard@keel": true
+    "keel-guard@keel": true,
+    "keel@keel": true
   }
 }
